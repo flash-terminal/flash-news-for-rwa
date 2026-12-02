@@ -1,0 +1,1205 @@
+[
+ {
+  "rank": 1,
+  "slug": "gold",
+  "name": "Gold",
+  "symbol": "GOLD",
+  "keyword": [
+   "gold",
+   "GOLD"
+  ],
+  "category": null,
+  "exception": false,
+  "chart": true
+ },
+ {
+  "rank": 2,
+  "slug": "apple",
+  "name": "Apple Inc.",
+  "symbol": "AAPL",
+  "keyword": [
+   "apple",
+   "AAPL"
+  ],
+  "category": null,
+  "exception": false,
+  "chart": true
+ },
+ {
+  "rank": 3,
+  "slug": "nvidia",
+  "name": "Nvidia Corp",
+  "symbol": "NVDA",
+  "keyword": [
+   "nvidia",
+   "NVDA"
+  ],
+  "category": null,
+  "exception": false,
+  "chart": true
+ },
+ {
+  "rank": 4,
+  "slug": "google",
+  "name": "Alphabet Inc Class A",
+  "symbol": "GOOGL",
+  "keyword": [
+   "google",
+   "GOOGL"
+  ],
+  "category": null,
+  "exception": false,
+  "chart": true
+ },
+ {
+  "rank": 5,
+  "slug": "microsoft",
+  "name": "Microsoft Corp",
+  "symbol": "MSFT",
+  "keyword": [
+   "microsoft",
+   "MSFT"
+  ],
+  "category": null,
+  "exception": false,
+  "chart": true
+ },
+ {
+  "rank": 6,
+  "slug": "amazon",
+  "name": "Amazon.com Inc",
+  "symbol": "AMZN",
+  "keyword": [
+   "amazon",
+   "AMZN"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 7,
+  "slug": "silver",
+  "name": "Silver",
+  "symbol": "SILVER",
+  "keyword": [
+   "silver",
+   "SILVER"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 8,
+  "slug": "tsm",
+  "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+  "symbol": "TSM",
+  "keyword": [
+   "tsm",
+   "TSMC",
+   "TSM"
+  ],
+  "category": null,
+  "exception": true
+ },
+ {
+  "rank": 9,
+  "slug": "spacex",
+  "name": "SpaceX",
+  "symbol": "SPCX",
+  "keyword": [
+   "spacex",
+   "SPCX"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 10,
+  "slug": "tesla",
+  "name": "Tesla, Inc.",
+  "symbol": "TSLA",
+  "keyword": [
+   "tesla",
+   "TSLA"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 11,
+  "slug": "meta",
+  "name": "Meta Platforms, Inc.",
+  "symbol": "META",
+  "keyword": [
+   "meta",
+   "META"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 12,
+  "slug": "broadcom",
+  "name": "Broadcom Inc",
+  "symbol": "AVGO",
+  "keyword": [
+   "broadcom",
+   "AVGO"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 13,
+  "slug": "anthropic",
+  "name": "Anthropic",
+  "symbol": "ANT",
+  "keyword": [
+   "anthropic",
+   "ANT"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 14,
+  "slug": "eli-lilly",
+  "name": "Eli Lilly And Co",
+  "symbol": "LLY",
+  "keyword": [
+   "eli lilly",
+   "LLY"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 15,
+  "slug": "berkshire-hathaway-inc-class-b",
+  "name": "Berkshire Hathaway Inc Class B",
+  "symbol": "BRK.B",
+  "keyword": [
+   "berkshire hathaway inc class b",
+   "BRK.B"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 16,
+  "slug": "walmart",
+  "name": "Walmart Inc",
+  "symbol": "WMT",
+  "keyword": [
+   "walmart",
+   "WMT"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 17,
+  "slug": "sk-hynix",
+  "name": "SK Hynix",
+  "symbol": "SKHY",
+  "keyword": [
+   "sk hynix",
+   "SKHY"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 18,
+  "slug": "jpmorgan",
+  "name": "JPmorgan Chase & Co",
+  "symbol": "JPM",
+  "keyword": [
+   "jpmorgan",
+   "JPM"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 19,
+  "slug": "micron-technology",
+  "name": "Micron Technology Inc",
+  "symbol": "MU",
+  "keyword": [
+   "micron technology",
+   "MU"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 20,
+  "slug": "visa",
+  "name": "Visa Inc",
+  "symbol": "V",
+  "keyword": [
+   "visa",
+   "V"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 21,
+  "slug": "amd",
+  "name": "Advanced Micro Devices Inc",
+  "symbol": "AMD",
+  "keyword": [
+   "amd",
+   "AMD"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 22,
+  "slug": "exxon",
+  "name": "Exxon Mobil Corp",
+  "symbol": "XOM",
+  "keyword": [
+   "exxon",
+   "XOM"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 23,
+  "slug": "johnson-johnson",
+  "name": "Johnson & Johnson",
+  "symbol": "JNJ",
+  "keyword": [
+   "johnson johnson",
+   "JNJ"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 24,
+  "slug": "mastercard",
+  "name": "Mastercard Inc",
+  "symbol": "MA",
+  "keyword": [
+   "mastercard",
+   "MA"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 25,
+  "slug": "abbvie",
+  "name": "AbbVie Inc",
+  "symbol": "ABBV",
+  "keyword": [
+   "abbvie",
+   "ABBV"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 26,
+  "slug": "asml",
+  "name": "ASML Holding NV",
+  "symbol": "ASML",
+  "keyword": [
+   "asml",
+   "ASML"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 27,
+  "slug": "costco-wholesale",
+  "name": "Costco Wholesale Corp",
+  "symbol": "COST",
+  "keyword": [
+   "costco wholesale",
+   "COST"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 28,
+  "slug": "palantir-technologies",
+  "name": "Palantir Technologies Inc",
+  "symbol": "PLTR",
+  "keyword": [
+   "palantir technologies",
+   "PLTR"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 29,
+  "slug": "chevron",
+  "name": "Chevron Corp",
+  "symbol": "CVX",
+  "keyword": [
+   "chevron",
+   "CVX"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 30,
+  "slug": "coca-cola",
+  "name": "Coca-Cola Co",
+  "symbol": "KO",
+  "keyword": [
+   "coca cola",
+   "KO"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 31,
+  "slug": "procter-gamble",
+  "name": "Procter & Gamble Co",
+  "symbol": "PG",
+  "keyword": [
+   "procter gamble",
+   "PG"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 32,
+  "slug": "cisco-systems",
+  "name": "Cisco Systems Inc",
+  "symbol": "CSCO",
+  "keyword": [
+   "cisco systems",
+   "CSCO"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 33,
+  "slug": "home-depot",
+  "name": "Home Depot Inc",
+  "symbol": "HD",
+  "keyword": [
+   "home depot",
+   "HD"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 34,
+  "slug": "merck",
+  "name": "Merck & Co Inc",
+  "symbol": "MRK",
+  "keyword": [
+   "merck",
+   "MRK"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 35,
+  "slug": "general-electric",
+  "name": "General Electric Co",
+  "symbol": "GE",
+  "keyword": [
+   "general electric",
+   "GE"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 36,
+  "slug": "bank-of-america",
+  "name": "Bank of America Corp",
+  "symbol": "BAC",
+  "keyword": [
+   "bank of america",
+   "BAC"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 37,
+  "slug": "oracle",
+  "name": "Oracle Corp",
+  "symbol": "ORCL",
+  "keyword": [
+   "oracle",
+   "ORCL"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 38,
+  "slug": "intel",
+  "name": "Intel Corp",
+  "symbol": "INTC",
+  "keyword": [
+   "intel",
+   "INTC"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 39,
+  "slug": "palo-alto-networks",
+  "name": "Palo Alto Networks Inc",
+  "symbol": "PANW",
+  "keyword": [
+   "palo alto networks",
+   "PANW"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 40,
+  "slug": "unitedhealth",
+  "name": "UnitedHealth Group Inc",
+  "symbol": "UNH",
+  "keyword": [
+   "unitedhealth",
+   "UNH"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 41,
+  "slug": "hsbc-holdings-plc",
+  "name": "HSBC Holdings PLC",
+  "symbol": "HSBC",
+  "keyword": [
+   "hsbc holdings plc",
+   "HSBC"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 42,
+  "slug": "novartis-ag",
+  "name": "Novartis Ag",
+  "symbol": "NVS",
+  "keyword": [
+   "novartis ag",
+   "Novartis",
+   "NVS"
+  ],
+  "category": null,
+  "exception": true
+ },
+ {
+  "rank": 43,
+  "slug": "astrazeneca",
+  "name": "AstraZeneca PLC",
+  "symbol": "AZN",
+  "keyword": [
+   "astrazeneca",
+   "AZN"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 44,
+  "slug": "philip-morris",
+  "name": "Philip Morris International Inc",
+  "symbol": "PM",
+  "keyword": [
+   "philip morris",
+   "PM"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 45,
+  "slug": "shell-plc",
+  "name": "Shell plc",
+  "symbol": "SHEL",
+  "keyword": [
+   "shell plc",
+   "SHEL"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 46,
+  "slug": "morgan-stanley",
+  "name": "Morgan Stanley",
+  "symbol": "MS",
+  "keyword": [
+   "morgan stanley"
+  ],
+  "category": null,
+  "exception": true
+ },
+ {
+  "rank": 47,
+  "slug": "rtx",
+  "name": "Rtx Corp",
+  "symbol": "RTX",
+  "keyword": [
+   "rtx",
+   "RTX"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 48,
+  "slug": "caterpillar",
+  "name": "Caterpillar",
+  "symbol": "CAT",
+  "keyword": [
+   "caterpillar"
+  ],
+  "category": null,
+  "exception": true
+ },
+ {
+  "rank": 49,
+  "slug": "applied-materials",
+  "name": "Applied Materials",
+  "symbol": "AMAT",
+  "keyword": [
+   "applied materials",
+   "AMAT"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 50,
+  "slug": "texas-instruments",
+  "name": "Texas Instruments Inc",
+  "symbol": "TXN",
+  "keyword": [
+   "texas instruments",
+   "TXN"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 51,
+  "slug": "amgen",
+  "name": "Amgen",
+  "symbol": "AMGN",
+  "keyword": [
+   "amgen",
+   "AMGN"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 52,
+  "slug": "royal-bank-of-canada",
+  "name": "Royal Bank of Canada",
+  "symbol": "RY",
+  "keyword": [
+   "royal bank of canada",
+   "RY"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 53,
+  "slug": "toyota-motor",
+  "name": "Toyota Motor Corp",
+  "symbol": "TM",
+  "keyword": [
+   "toyota motor",
+   "TM"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 54,
+  "slug": "lam-research",
+  "name": "Lam Research Corp",
+  "symbol": "LRCX",
+  "keyword": [
+   "lam research",
+   "LRCX"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 55,
+  "slug": "netflix",
+  "name": "Netflix",
+  "symbol": "NFLX",
+  "keyword": [
+   "netflix",
+   "NFLX"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 56,
+  "slug": "thermo-fisher",
+  "name": "Thermo Fisher Scientific Inc",
+  "symbol": "TMO",
+  "keyword": [
+   "thermo fisher",
+   "TMO"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 57,
+  "slug": "wells-fargo",
+  "name": "Wells Fargo & Co",
+  "symbol": "WFC",
+  "keyword": [
+   "wells fargo",
+   "WFC"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 58,
+  "slug": "goldman-sachs",
+  "name": "Goldman Sachs Group Inc",
+  "symbol": "GS",
+  "keyword": [
+   "goldman sachs",
+   "GS"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 59,
+  "slug": "arista-networks",
+  "name": "Arista Networks",
+  "symbol": "ANET",
+  "keyword": [
+   "arista networks",
+   "ANET"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 60,
+  "slug": "linde-plc",
+  "name": "Linde PLC",
+  "symbol": "LIN",
+  "keyword": [
+   "Linde"
+  ],
+  "category": null,
+  "exception": true
+ },
+ {
+  "rank": 61,
+  "slug": "sap-se",
+  "name": "SAP SE",
+  "symbol": "SAP",
+  "keyword": [
+   "sap se",
+   "SAP"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 62,
+  "slug": "crowdstrike",
+  "name": "Crowdstrike Holdings Inc",
+  "symbol": "CRWD",
+  "keyword": [
+   "crowdstrike",
+   "CRWD"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 63,
+  "slug": "ibm",
+  "name": "IBM",
+  "symbol": "IBM",
+  "keyword": [
+   "ibm",
+   "IBM"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 64,
+  "slug": "mitsubishi-ufj-financial-group-inc",
+  "name": "Mitsubishi UFJ Financial Group, Inc.",
+  "symbol": "MUFG",
+  "keyword": [
+   "mitsubishi ufj financial group inc",
+   "MUFG"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 65,
+  "slug": "disney",
+  "name": "Walt Disney Co",
+  "symbol": "DIS",
+  "keyword": [
+   "disney",
+   "DIS"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 66,
+  "slug": "alibaba",
+  "name": "Alibaba Group Holding Ltd",
+  "symbol": "BABA",
+  "keyword": [
+   "alibaba",
+   "BABA"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 67,
+  "slug": "gilead-sciences-inc",
+  "name": "Gilead Sciences, Inc.",
+  "symbol": "GILD",
+  "keyword": [
+   "gilead sciences inc",
+   "GILD"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 68,
+  "slug": "dell-technologies-inc",
+  "name": "Dell Technologies Inc.",
+  "symbol": "DELL",
+  "keyword": [
+   "dell technologies inc",
+   "DELL"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 69,
+  "slug": "american-express",
+  "name": "American Express Co",
+  "symbol": "AXP",
+  "keyword": [
+   "american express",
+   "AXP"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 70,
+  "slug": "ge-vernova-inc",
+  "name": "GE Vernova Inc.",
+  "symbol": "GEV",
+  "keyword": [
+   "ge vernova inc",
+   "GEV"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 71,
+  "slug": "amphenol-corporation",
+  "name": "Amphenol Corporation",
+  "symbol": "APH",
+  "keyword": [
+   "amphenol corporation",
+   "APH"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 72,
+  "slug": "citigroup",
+  "name": "Citigroup Inc",
+  "symbol": "C",
+  "keyword": [
+   "citigroup",
+   "C"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 73,
+  "slug": "verizon-communications",
+  "name": "Verizon Communications Inc",
+  "symbol": "VZ",
+  "keyword": [
+   "verizon communications",
+   "VZ"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 74,
+  "slug": "totalenergies-se",
+  "name": "TotalEnergies SE",
+  "symbol": "TTE",
+  "keyword": [
+   "totalenergies se",
+   "TTE"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 75,
+  "slug": "pepsico",
+  "name": "PepsiCo Inc",
+  "symbol": "PEP",
+  "keyword": [
+   "pepsico",
+   "PEP"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 76,
+  "slug": "kla",
+  "name": "KLA Corp",
+  "symbol": "KLAC",
+  "keyword": [
+   "kla",
+   "KLAC"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 77,
+  "slug": "mcdonald",
+  "name": "McDonald's Corp",
+  "symbol": "MCD",
+  "keyword": [
+   "mcdonald",
+   "MCD"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 78,
+  "slug": "bhp-group-limited",
+  "name": "BHP Group Limited",
+  "symbol": "BHP",
+  "keyword": [
+   "bhp group limited",
+   "BHP"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 79,
+  "slug": "toronto-dominion-bank",
+  "name": "Toronto Dominion Bank",
+  "symbol": "TD",
+  "keyword": [
+   "toronto dominion bank",
+   "TD"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 80,
+  "slug": "arm-holdings-plc",
+  "name": "Arm Holdings PLC - ADR",
+  "symbol": "ARM",
+  "keyword": [
+   "arm holdings plc",
+   "ARM"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 81,
+  "slug": "abbott",
+  "name": "Abbott Laboratories",
+  "symbol": "ABT",
+  "keyword": [
+   "abbott",
+   "ABT"
+  ],
+  "category": "economy",
+  "exception": true
+ },
+ {
+  "rank": 82,
+  "slug": "blackrock",
+  "name": "BlackRock Inc",
+  "symbol": "BLK",
+  "keyword": [
+   "blackrock",
+   "BLK"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 83,
+  "slug": "t-mobile-us",
+  "name": "T-Mobile Us Inc",
+  "symbol": "TMUS",
+  "keyword": [
+   "t mobile us",
+   "TMUS"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 84,
+  "slug": "shopify",
+  "name": "Shopify Inc",
+  "symbol": "SHOP",
+  "keyword": [
+   "shopify",
+   "SHOP"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 85,
+  "slug": "union-pacific-corp",
+  "name": "Union Pacific Corp.",
+  "symbol": "UNP",
+  "keyword": [
+   "union pacific corp",
+   "UNP"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 86,
+  "slug": "nextera-energy",
+  "name": "NextEra Energy Inc",
+  "symbol": "NEE",
+  "keyword": [
+   "nextera energy",
+   "NEE"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 87,
+  "slug": "qualcomm",
+  "name": "Qualcomm Inc",
+  "symbol": "QCOM",
+  "keyword": [
+   "qualcomm",
+   "QCOM"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 88,
+  "slug": "novo-nordisk",
+  "name": "Novo Nordisk A/S",
+  "symbol": "NVO",
+  "keyword": [
+   "novo nordisk",
+   "NVO"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 89,
+  "slug": "welltower-inc",
+  "name": "Welltower Inc.",
+  "symbol": "WELL",
+  "keyword": [
+   "welltower inc",
+   "WELL"
+  ],
+  "category": "economy",
+  "exception": true
+ },
+ {
+  "rank": 90,
+  "slug": "deere",
+  "name": "Deere & Co",
+  "symbol": "DE",
+  "keyword": [
+   "deere",
+   "DE"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 91,
+  "slug": "analog-devices",
+  "name": "Analog Devices",
+  "symbol": "ADI",
+  "keyword": [
+   "analog devices",
+   "ADI"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 92,
+  "slug": "banco-santander-s-a",
+  "name": "Banco Santander S.A.",
+  "symbol": "SAN",
+  "keyword": [
+   "Santander",
+   "Banco Santander"
+  ],
+  "category": null,
+  "exception": true
+ },
+ {
+  "rank": 93,
+  "slug": "conocophillips",
+  "name": "ConocoPhillips",
+  "symbol": "COP",
+  "keyword": [
+   "conocophillips"
+  ],
+  "category": null,
+  "exception": true
+ },
+ {
+  "rank": 94,
+  "slug": "pfizer",
+  "name": "Pfizer Inc",
+  "symbol": "PFE",
+  "keyword": [
+   "pfizer",
+   "PFE"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 95,
+  "slug": "charles-schwab",
+  "name": "Charles Schwab Corporation",
+  "symbol": "SCHW",
+  "keyword": [
+   "charles schwab",
+   "SCHW"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 96,
+  "slug": "salesforce",
+  "name": "Salesforce Inc",
+  "symbol": "CRM",
+  "keyword": [
+   "salesforce",
+   "CRM"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 97,
+  "slug": "danaher",
+  "name": "Danaher Corp",
+  "symbol": "DHR",
+  "keyword": [
+   "danaher",
+   "DHR"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 98,
+  "slug": "sony-group-corporation",
+  "name": "Sony Group Corporation",
+  "symbol": "SONY",
+  "keyword": [
+   "sony group corporation",
+   "SONY"
+  ],
+  "category": null,
+  "exception": false
+ },
+ {
+  "rank": 99,
+  "slug": "anheuser-busch-inbev-sa-nv",
+  "name": "Anheuser-Busch INBEV SA/NV",
+  "symbol": "BUD",
+  "keyword": [
+   "Anheuser-Busch InBev",
+   "AB InBev",
+   "BUD"
+  ],
+  "category": null,
+  "exception": true
+ },
+ {
+  "rank": 100,
+  "slug": "att-inc",
+  "name": "AT&T Inc",
+  "symbol": "T",
+  "keyword": [
+   "AT&T"
+  ],
+  "category": null,
+  "exception": true
+ }
+]

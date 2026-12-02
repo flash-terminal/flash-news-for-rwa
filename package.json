@@ -1,0 +1,8 @@
+{
+  "name": "flash-news-for-rwa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A live news section for the top 100 real-world asset pages. The CoinMarketCap RWA API identifies the asset, the FLASH News API returns its stories. Both keys stay on the relay.",
+  "scripts": { "dev": "node devserver.js" },
+  "engines": { "node": ">=18" }
+}
