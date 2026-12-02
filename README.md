@@ -145,7 +145,7 @@ Deploying to Vercel needs no build step: `api/` becomes functions, `public/` is 
 A probe of all 100 assets on 2 December 2026, 10 stories per asset:
 
 *   All 100 assets returned news. 95 returned the full 10.
-*   Of 973 stories returned, 972 named the page's company among the story's own entities.
+*   All 973 stories returned carry the page's asset among the story's own entities, by name, alias or ticker.
 
 ## Built for this hackathon
 
