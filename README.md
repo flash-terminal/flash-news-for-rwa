@@ -2,7 +2,12 @@
 
 **Matching news to a tokenized stock takes a vast amount of metadata. The CoinMarketCap RWA API provides it in a single call.**
 
-FLASH News for RWA is what that call makes possible: a live news section on the real-world asset pages of the top 100 tokenized assets. CoinMarketCap says which asset a token stands for. The FLASH News API returns what is happening to it, ranked by impact, in 16 languages.
+With the CoinMarketCap API, two hard things become simple:
+
+1.  **Matching news to a tokenized stock.** You need to know which company is under each token, its name and ticker, and every other token that wraps it, and you need to keep tracking all of that. One RWA call returns it.
+2.  **Showing the important news on the price chart.** You need a price that keeps moving when the stock market is closed, a way to choose one token out of many, and that token's price history. Two more calls return it.
+
+FLASH News for RWA is what those calls make possible: a live news section on the real-world asset pages of the top 100 tokenized assets, and a live chart with the news marked on it. CoinMarketCap says which asset a token stands for. The FLASH News API returns what is happening to it, ranked by impact, in 16 languages.
 
 Built for *Build with CMC: API Hackathon Round 2*, track **Real World Assets**.
 
@@ -27,13 +32,12 @@ No newsroom writes about `NVDAon`. All nine match the same news: the news about 
 | The name and the ticker the market uses | These are the search terms. A token symbol is not |
 | That many tokens are one asset | Nine tokens must share one news feed, not nine empty ones |
 | What kind of asset it is, and where it lists | Gold and Silver sit on the same list as Apple, and are not companies |
-| Which token stands for the asset on a chart, and its id in the price API | To draw one price line and place news on it |
 
 CoinMarketCap tracks thousands of tokenized assets and their wrappers. Without an API, this metadata is a table somebody keeps by hand for every one of them, and fixes every time an issuer lists a new wrapper.
 
 ## The solution: one CoinMarketCap call
 
-The CoinMarketCap RWA API is built the way news needs it: the underlying asset is the record, and the tokens are its wrappers. One call, addressed by the same slug the page URL uses, costs 1 credit and answers the first four rows of that table:
+The CoinMarketCap RWA API is built the way news needs it: the underlying asset is the record, and the tokens are its wrappers. One call, addressed by the same slug the page URL uses, costs 1 credit and answers that table:
 
 ```
 GET /v5/real-world-assets/info?rwa_slug=nvidia
@@ -55,13 +59,37 @@ page ──▶ relay ──▶ CoinMarketCap  /v5/real-world-assets/info?rwa_slu
 
 The same rule, with no table of companies behind it, serves all 100 pages, the stocks and Gold and Silver alike. Eleven assets carry a fixed override, because news uses a name the API does not return (TSMC, AB InBev) or the ticker is an ordinary word (`MS`, `CAT`). Those are listed in [`FEEDBACK.md`](FEEDBACK.md).
 
-The fifth row takes one more call. `/v5/real-world-assets/quotes/latest` returns the asset's tokens, each with its market cap and its `crypto_id`. The relay takes the largest, and `/v3/cryptocurrency/quotes/historical` returns its price history. Two calls from a stock slug to a live chart.
+## News on the chart
+
+**What it is.** On the top 5 pages (Gold, Apple, Nvidia, Alphabet, Microsoft) the Tokenized chart is live, and every important story about the asset sits on the price line at the moment it was published. Click a marker and the stories of that moment open: headline, publisher, summary, link to the original.
+
+**Why it helps.** A chart shows that the price moved. It does not show what was going on. Someone looking at a sharp move on a tokenized stock has to leave the page and search the date. With the news on the line, the question "what happened here?" is answered where it is asked. It matters most for tokenized stocks, because they trade through the night and the weekend, when the stock market is closed and the news does not stop. The markers show when a story came out. They make no claim about why the price moved.
+
+**What it takes.**
+
+| What you have to know | Why the chart needs it |
+| --- | --- |
+| A price for the asset that runs around the clock | News breaks outside market hours. A line that stops at the closing bell has nowhere to put it |
+| Which of the asset's many tokens to draw | Nine Nvidia tokens are nine price lines. A page needs one |
+| That token's id in the price API | To ask for its history |
+| The history itself, at a step fine enough to place a story | A story belongs on the hour, or the five minutes, it was published in |
+
+**How the CoinMarketCap API solves it.** Two calls, starting from the same slug:
+
+```
+GET /v5/real-world-assets/quotes/latest?rwa_slug=nvidia            the tokens, each with market cap and crypto_id
+GET /v3/cryptocurrency/quotes/historical?id=<crypto_id>&interval=1h   the price history of the largest one
+```
+
+The first call returns every token of the asset with its market cap and its `crypto_id`. The relay takes the largest. The second call returns that token's price, in 5-minute points for one day and hourly points for five days and one month. No table of tokens, no second data vendor, no mapping between a stock and its wrappers.
+
+On that line the page places the FLASH stories: impact 4 to 5, the asset among the story's own entities, event stories only, one per event. The line under the chart names the token it draws, so nobody reads it as the stock's own price.
 
 ## What you see
 
 *   **A news section on each of the 100 pages**, directly under Markets. *Latest* is every story about the asset, newest first. *Top* keeps the stories with impact 4 to 5 on the FLASH scale of 1 to 5. When that returns fewer than 10 stories, or none from the last 7 days, impact 3 joins.
 *   **16 languages.** One switch changes every headline and summary.
-*   **A live chart with news on it, on the top 5 pages** (Gold, Apple, Nvidia, Alphabet, Microsoft). The tokenized price comes live from the CoinMarketCap API, and each impact 4 to 5 story about the asset is marked at the time it was published. The markers show when a story came out. They make no claim about why the price moved. The line under the chart names the token it draws, so nobody reads it as the stock's own price.
+*   **A live chart with news on it, on the top 5 pages.** See *News on the chart* above.
 *   **An "API calls" panel on every page.** Every call the page just made: the CoinMarketCap call with its parameters, status, time and credits, the identity that came back, the search terms built from it, then the FLASH calls.
 
 Both API keys live in the relay's environment and never reach the browser. The relay accepts only the 100 known slugs, a fixed set of tabs and ranges, and 16 languages. It does not follow redirects and does not copy upstream error bodies.
