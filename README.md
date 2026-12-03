@@ -12,7 +12,7 @@ FLASH News for RWA is what those calls make possible: a live news section on the
 Built for *Build with CMC: API Hackathon Round 2*, track **Real World Assets**.
 
 *   Live demo: https://rwa.flash.im
-*   Demo video: (link to be added)
+*   Demo video: https://youtu.be/n__eiXid-vg
 *   Evidence of real API calls: [`evidence/`](evidence/README.md)
 *   Notes on the API: [`FEEDBACK.md`](FEEDBACK.md)
 
