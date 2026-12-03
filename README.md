@@ -142,10 +142,11 @@ Deploying to Vercel needs no build step: `api/` becomes functions, `public/` is 
 
 ## What we measured
 
-A probe of all 100 assets on 2 December 2026, 10 stories per asset:
+A paced pass over all 100 assets on the live deployment, 3 December 2026, up to 50 stories per asset:
 
-*   All 100 assets returned news. 95 returned the full 10.
-*   All 973 stories returned carry the page's asset among the story's own entities, by name, alias or ticker.
+*   All 100 assets returned news. 3,998 stories in all.
+*   95 of the 100 returned 10 stories or more, and 63 returned the full 50 we asked for.
+*   3,997 of the 3,998 stories carry the page's asset among the story's own entities, by name, alias or ticker (three Disney stories through Disney+). One story on the AT&T page matched a different entity named ATT.
 
 ## Built for this hackathon
 
