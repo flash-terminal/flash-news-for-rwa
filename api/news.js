@@ -105,6 +105,17 @@ async function flash(params) {
   return { ...r, url, items, call: { api: "flash", method: "GET", url, status: r.status, ms: r.ms, count: items.length } };
 }
 
+// Stories saved before the image host moved still carry the old bucket address in sourceImageUrl (Odaily's fixed
+// picture). The same file is served from media-delivery.flash.im, so the address goes out there. Once the API sends
+// the new host itself this changes nothing.
+const OLD_IMAGE_HOST = /^https:\/\/[a-z]+-ai-files\.s3\.amazonaws\.com\//;
+function moveHost(it) {
+  const fix = (u) => (typeof u === "string" ? u.replace(OLD_IMAGE_HOST, "https://media-delivery.flash.im/") : u);
+  const out = { ...it, sourceImageUrl: fix(it.sourceImageUrl) };
+  if (it.source && it.source.logoUrl) out.source = { ...it.source, logoUrl: fix(it.source.logoUrl) };
+  return out;
+}
+
 module.exports = async function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET,OPTIONS");
@@ -181,7 +192,7 @@ module.exports = async function handler(req, res) {
     slug, tab, lang,
     asset: { ...id.ident, keyword: t.keyword, rule: t.rule, category: asset.category || null },
     impact,                           // what the Important list holds: "4,5" or "3,4,5"
-    items: r.items,
+    items: r.items.map(moveHost),
     cmcCalls, flashCalls,
     fetchedAt: new Date().toISOString(),
   };

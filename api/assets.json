@@ -969,8 +969,7 @@
   "name": "Abbott Laboratories",
   "symbol": "ABT",
   "keyword": [
-   "abbott",
-   "ABT"
+   "Abbott Laboratories"
   ],
   "category": "economy",
   "exception": true
@@ -1199,7 +1198,7 @@
   "keyword": [
    "AT&T"
   ],
-  "category": null,
+  "category": "economy",
   "exception": true
  }
 ]

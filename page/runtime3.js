@@ -261,8 +261,8 @@
   /* ---------------------------------------------------------------- 2b. live chart (top 5 only, CFG.chart)
      CoinMarketCap's Stock | Tokenized switch: Tokenized opens first and is ours, drawn from the CoinMarketCap API
      (/api/chart: the largest token by market cap, 1D 5D 1M, 1M first). Stock keeps the saved picture.
-     News at this time: impact 4 to 5 + the asset among the entities + event stories
-     only (no Roundup / Analysis / Opinion headline) + one per clusterId, a neutral icon on the line at publishedAt, all of them; icons within 26px share one. */
+     News at this time: impact 4 to 5 + the asset among the entities + event stories and price stories that name the asset
+     (no Roundup / Analysis / Opinion headline) + one per clusterId, a neutral icon on the line at publishedAt, all of them; icons within 26px share one. */
   var EV = { "regulation-action": 1, "policy-decision": 1, "data-release": 1, "security-incident": 1, "corporate-action": 1, "legal-action": 1,
              "geopolitical-event": 1, "funding-deal": 1, "election": 1, "appointment": 1, "diplomatic-event": 1, "official-statement": 1,
              "ops-notice": 1, "disaster": 1 };
@@ -323,13 +323,27 @@
       LIVE.data[range] = j;
     }).catch(function () { LIVE.data[range] = { error: "network error" }; }).then(function () { drawLive(); status(); });
   }
-  /* the stories the chart may carry: impact 4-5 (relay), the asset among the entities, event stories, one per clusterId */
+  /* the stories the chart may carry: impact 4-5 (relay), the asset among the entities, event stories and price stories
+     whose headline names the asset, one per clusterId */
+  function namedIn(it, T) {
+    var hl = String(it.headline || "").toLowerCase();
+    return (it.entities || []).some(function (e) {
+      if (!isAsset(e, T)) return false;
+      return [e.name, e.ticker].concat(e.aliases || []).some(function (n) {
+        n = String(n || "").toLowerCase(); if (n.length < 2) return false;
+        for (var i = hl.indexOf(n); i >= 0; i = hl.indexOf(n, i + 1)) {      /* a whole word: "gold" yes, "goldman" no */
+          if (!/[a-z]/.test(hl.charAt(i - 1) || " ") && !/[a-z]/.test(hl.charAt(i + n.length) || " ")) return true;
+        }
+        return false;
+      });
+    });
+  }
   /* which stories and where: always the English list, so the icons stay put when the language changes;
      the popover shows each story in the chosen language when it is translated, in English when it is not */
   function chartStories() {
     var d = CACHE["chart|en"], T = assetTerms(), seen = {}, out = [];
     ((d && d.items) || []).forEach(function (it) {
-      if (!EV[it.eventType] || (it.impact || 0) < 4) return;
+      if ((it.impact || 0) < 4 || !(EV[it.eventType] || (it.eventType === "market-move" && namedIn(it, T)))) return;
       if (/^(Roundup|Analysis|Opinion)\s*:/i.test(it.headline || "")) return;    /* a roundup or analysis stays off the chart, even with an event type */
       if (!(it.entities || []).some(function (e) { return isAsset(e, T); })) return;
       var k = it.clusterId || it.id; if (seen[k]) return; seen[k] = 1;
@@ -373,7 +387,8 @@
         (day ? pad(dt.getHours()) + ":" + pad(dt.getMinutes()) : dt.getDate() + " " + MON[dt.getMonth()]) + "</text>";
     }
     /* News at this time: neutral icons on the line, 26px apart at least (closer ones share one icon with a count) */
-    var st = chartStories().filter(function (it) { var t = Date.parse(it.publishedAt); return t >= t0 && t <= t1; })
+    /* a story after the last price point (the hour still running) sits on the last bar */
+    var st = chartStories().filter(function (it) { var t = Date.parse(it.publishedAt); return t >= t0 && t <= Math.max(t1, Date.now()); })
       .sort(function (a, b) { return Date.parse(a.publishedAt) - Date.parse(b.publishedAt); });
     /* a story sits on the bar it was published in, at the bar's start: a story inside a steep hour shows at the foot of the move, not part way up it */
     function barOf(t) { var i = 0; while (i + 1 < pts.length && pts[i + 1][0] <= t) i++; return pts[i]; }

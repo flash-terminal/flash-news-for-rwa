@@ -83,7 +83,7 @@ GET /v3/cryptocurrency/quotes/historical?id=<crypto_id>&interval=1h   the price 
 
 The first call returns every token of the asset with its market cap and its `crypto_id`. The relay takes the largest. The second call returns that token's price, in 5-minute points for one day and hourly points for five days and one month. No table of tokens, no second data vendor, no mapping between a stock and its wrappers.
 
-On that line the page places the FLASH stories: impact 4 to 5, the asset among the story's own entities, event stories only, one per event. The line under the chart names the token it draws, so nobody reads it as the stock's own price.
+On that line the page places the FLASH stories: impact 4 to 5, the asset among the story's own entities, event stories and price stories whose headline names the asset, one per event. The line under the chart names the token it draws, so nobody reads it as the stock's own price.
 
 ## What you see
 
@@ -142,11 +142,11 @@ Deploying to Vercel needs no build step: `api/` becomes functions, `public/` is 
 
 ## What we measured
 
-A paced pass over all 100 assets on the live deployment, 3 December 2026, up to 50 stories per asset:
+A paced pass over all 100 assets on the live deployment, 4 December 2026, up to 50 stories per asset:
 
-*   All 100 assets returned news. 3,998 stories in all.
-*   95 of the 100 returned 10 stories or more, and 63 returned the full 50 we asked for.
-*   3,997 of the 3,998 stories carry the page's asset among the story's own entities, by name, alias or ticker (three Disney stories through Disney+). One story on the AT&T page matched a different entity named ATT.
+*   All 100 assets returned news. 3,999 stories in all.
+*   95 of the 100 returned 10 stories or more, and 64 returned the full 50 we asked for.
+*   No call failed, and the news pass cost 100 CoinMarketCap credits, one per asset.
 
 ## Built for this hackathon
 
